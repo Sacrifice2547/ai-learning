@@ -11,5 +11,6 @@
 | PyTorch 实践 | [07 手写神经网络](notes/lesson-07.md) · [08 全连接层与优化器](notes/lesson-08.md) |
 | 数据处理与模型评估 | [09 数据预处理](notes/lesson-09.md) · [10 特征工程与交叉验证](notes/lesson-10.md) |
 | 树模型 | [11 决策树与随机森林](notes/lesson-11.md) |
+| 模型选择 | [12 网格搜索、选择偏差与嵌套交叉验证](notes/lesson-12.md) |
 
 [实验记录](notebooks/) · [概念速查与易错点](notes/review.md)
