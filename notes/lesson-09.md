@@ -4,7 +4,7 @@
 
 **目标**：把一张真实的表格数据变成模型吃得下的张量，训练、用验证集挑轮数，生成提交文件交到 Kaggle。
 
-**数据**：train.csv 891 人 × 12 列，test.csv 418 人（没有 Survived）。数据准备见[运行说明](../README.md#运行方式)。
+**数据**：train.csv 891 人 × 12 列，test.csv 418 人（没有 Survived）。
 
 - 空值：Age 177 个，Cabin 687 个，Embarked 2 个（test.csv 里 Fare 还有 1 个）
 - 不用的列：PassengerId（编号）、Name、Ticket（一串文字）
