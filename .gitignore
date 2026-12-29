@@ -1,0 +1,30 @@
+# Local data and submissions
+data/
+submissions/
+*.csv
+*.csv.*
+*.zip
+*.parquet
+*.xlsx
+*.pkl
+*.pt
+*.pth
+*.joblib
+# Credentials
+.env
+.env.*
+.kaggle/
+kaggle.json
+*credentials*.json
+*.pem
+*.key
+# Local runtime
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
