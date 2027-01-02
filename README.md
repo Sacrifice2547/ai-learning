@@ -14,5 +14,6 @@
 | 模型选择 | [12 网格搜索、选择偏差与嵌套交叉验证](notes/lesson-12.md) |
 | 分类模型评估 | [13 类别不平衡、精确率与召回率、PR 与 ROC 曲线](notes/lesson-13.md) · [14 AP、AUC 与错误分析](notes/lesson-14.md) |
 | 神经网络训练 | [15 小批量训练、损失与正则化](notes/lesson-15.md) |
+| 自然语言处理 | [16 分词和词向量](notes/lesson-16.md) |
 
 [实验记录](notebooks/) · [概念速查与易错点](notes/review.md)
